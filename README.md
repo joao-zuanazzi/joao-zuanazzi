@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack · Mobile (Flutter) & Backend (PHP)**
 
-[LinkedIn](https://www.linkedin.com/in/joao-victor-zuanazzi/) · [E-mail](mailto:joao.zuanazzi.lourenco@gmail.com) · [Atividade no GitLab](https://gitlab.com/joaozuanazzi) · Mato Grosso do Sul, Brasil · 🇺🇸 [English version](README.en.md)
+[Site](https://joao-zuanazzi.github.io/) · [LinkedIn](https://www.linkedin.com/in/joao-victor-zuanazzi/) · [E-mail](mailto:joao.zuanazzi.lourenco@gmail.com) · [Atividade no GitLab](https://gitlab.com/joaozuanazzi) · Mato Grosso do Sul, Brasil · 🇺🇸 [English version](README.en.md)
 
 ## Sobre
 
